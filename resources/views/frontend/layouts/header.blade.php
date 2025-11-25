@@ -1,0 +1,85 @@
+<div class="container position-relative d-flex align-items-center justify-content-between">
+
+    <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">TravelTime</h1>
+    </a>
+
+    <nav id="navmenu" class="navmenu">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li class="dropdown"><a href="#"><span>More Pages</span> <i
+                        class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                    <li><a href="destination-details.html">Destination Details</a></li>
+                    <li><a href="tour-details.html">Tour Details</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="testimonials">Testimonials</a></li>
+                    <li><a href="faq.html">Frequently Asked Questions</a></li>
+                    <li><a href="blog-details.html">Blog Details</a></li>
+                    <li><a href="terms.html">Terms</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="404.html">404</a></li>
+                </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Dropdown</span> <i
+                        class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                    <li><a href="#">Dropdown 1</a></li>
+                    <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i
+                                class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            <li><a href="#">Deep Dropdown 1</a></li>
+                            <li><a href="#">Deep Dropdown 2</a></li>
+                            <li><a href="#">Deep Dropdown 3</a></li>
+                            <li><a href="#">Deep Dropdown 4</a></li>
+                            <li><a href="#">Deep Dropdown 5</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Dropdown 2</a></li>
+                    <li><a href="#">Dropdown 3</a></li>
+                    <li><a href="#">Dropdown 4</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <div class="auth-buttons">
+        <a class="btn-auth btn-login" onclick="openLogin()">Sign In</a>
+        <a class="btn-auth btn-signup" href="index.html#about">Sign Up</a>
+    </div>
+
+
+</div>
+
+<div id="loginOverlay" class="overlay" onclick="closeLogin()"></div>
+
+<!-- Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <span class="close-btn" onclick="closeLogin()">&times;</span>
+        <h2>Đăng nhập</h2>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Nhập email..." required>
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" placeholder="Nhập mật khẩu..." required>
+            </div>
+
+            <button class="btn-submit" type="submit">Đăng nhập</button>
+        </form>
+    </div>
+</div>
